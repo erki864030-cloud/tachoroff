@@ -26,7 +26,7 @@ a{color:#0b57d0}hr{margin:2.5rem 0}li{margin:.35rem 0}
 <li>The app reads the card <strong>in read-only mode</strong>. It never writes anything to the card.</li>
 <li>The data read from the card (for example the driver details such as name, card number and date of birth; driving and rest times; vehicle registration numbers; countries and locations; events and faults) is stored <strong>only on your phone</strong>.</li>
 <li><strong>We do not receive any of it.</strong> The app does not send card data, files or reports to Flirtes OÜ or to any server of ours. We have no server for this.</li>
-<li>The app never sends driver card data to the internet. The internet is used only to check the Google Play subscription.</li>
+<li>The app uses the internet to check the Google Play subscription. Google's payment and protection components may send technical data to Google, for example about how the app runs and about errors. The app does not send driver card data to the internet.</li>
 <li>The app itself does not collect crash data. Google may collect it, depending on your Android settings.</li>
 <li>Cloud backup and phone-to-phone transfer of the app's data are switched off.</li>
 <li>The app has no advertising and no analytics or tracking tools.</li>
@@ -44,7 +44,7 @@ a{color:#0b57d0}hr{margin:2.5rem 0}li{margin:.35rem 0}
 <li>In the app, you can delete all data files of one driver (Files screen), and choose how long old data files are kept (Settings: 3 months, 450 days, or never delete). By default, files older than 450 days are deleted automatically. The newest file of each driver is never deleted automatically.</li>
 <li>You can also delete the files and folders yourself in your file manager.</li>
 <li>The app also keeps small settings and notes in its private storage (for example Employer's country, language, selected driver, optional e-mail address, retention time). Clearing the app's storage or uninstalling the app removes them.</li>
-<li><strong>After uninstalling:</strong> the files in <code>Documents/Tachoroff</code> <strong>stay on your phone</strong>. Delete them yourself in your file manager.</li>
+<li><strong>After uninstalling:</strong> the files in <code>Documents/Tachoroff</code> <strong>stay on your phone</strong>. Delete them yourself in your file manager. On Android 8 and 9, files are kept in the app's own folder unless you have chosen a folder yourself. In that case they are deleted together with the app.</li>
 </ul>
 <h2>5. Sharing by e-mail or PDF</h2>
 <p>The app never sends anything by itself. A monthly summary PDF is shared <strong>only when you press the share button</strong>. Then Android opens its share window and you choose which app (e.g. e-mail) to use. In the settings you can enter an optional e-mail address to which you can send the monthly summary PDF yourself; the app only pre-fills it as the recipient. After sharing, the file is in the hands of the app you selected and the recipient you chose, and their rules apply. For sharing, the app makes a temporary copy of the PDF in its private cache, and old temporary copies are removed.</p>
@@ -83,7 +83,7 @@ a{color:#0b57d0}hr{margin:2.5rem 0}li{margin:.35rem 0}
 <li>Äpp loeb kaarti <strong>ainult lugemisrežiimis</strong>. Kaardile ei kirjutata kunagi midagi.</li>
 <li>Kaardilt loetud andmed (juhi andmed, nt nimi, kaardi number ja sünniaeg; sõidu- ja puhkeajad; sõidukite registreerimisnumbrid; riigid ja asukohad; sündmused ja vead) salvestatakse <strong>ainult sinu telefoni</strong>.</li>
 <li><strong>Meie ei saa neid andmeid.</strong> Äpp ei saada kaardi andmeid, faile ega aruandeid Flirtes OÜ-le ega ühelegi meie serverile. Meil pole selleks serverit.</li>
-<li>Äpp ei saada juhikaardi andmeid kunagi internetti. Internetti kasutatakse ainult Google Play tellimuse kontrolliks.</li>
+<li>Äpp kasutab internetti Google Play tellimuse kontrolliks. Google'i makse- ja kaitseosa võib Google'ile saata tehnilisi andmeid, näiteks äpi tööd ja vigu puudutavat. Juhikaardi andmeid äpp internetti ei saada.</li>
 <li>Äpp ise krahhiandmeid ei kogu. Google võib neid koguda vastavalt sinu Androidi seadetele.</li>
 <li>Pilvevarundus ja andmete ülekanne telefonilt telefonile on äpi andmete jaoks välja lülitatud.</li>
 <li>Äpis pole reklaami ega jälgimis- või analüüsivahendeid.</li>
@@ -101,7 +101,7 @@ a{color:#0b57d0}hr{margin:2.5rem 0}li{margin:.35rem 0}
 <li>Äpis saad kustutada ühe juhi kõik andmefailid (Failide vaade) ja valida, kui kaua vanu andmefaile hoitakse (Seaded: 3 kuud, 450 päeva või ära kustuta). Vaikimisi kustutatakse üle 450 päeva vanused failid automaatselt. Iga juhi uusimat faili automaatselt ei kustutata.</li>
 <li>Failid ja kaustad saad ka ise failihalduris kustutada.</li>
 <li>Äpp hoiab oma privaatses mälus ka väikseid seadeid ja märkmeid (nt Tööandja riik, keel, valitud juht, soovi korral sinu e-posti aadress, säilitusaeg). Äpi mälu tühjendamine või äpi desinstallimine kustutab need.</li>
-<li><strong>Pärast desinstallimist:</strong> failid kaustas <code>Documents/Tachoroff</code> <strong>jäävad telefoni alles</strong>. Kustuta need ise failihalduris.</li>
+<li><strong>Pärast desinstallimist:</strong> failid kaustas <code>Documents/Tachoroff</code> <strong>jäävad telefoni alles</strong>. Kustuta need ise failihalduris. Android 8 ja 9 telefonides hoitakse faile äpi enda kaustas, kui sa pole ise kausta valinud. Siis kustuvad need koos äpiga.</li>
 </ul>
 <h2>5. Jagamine e-posti või PDF-ina</h2>
 <p>Äpp ei saada ise midagi. Kuu kokkuvõtte PDF jagatakse <strong>ainult siis, kui sa vajutad jagamisnuppu</strong>. Siis avab Android jagamisakna ja sina valid, millist äppi (nt e-posti) kasutada. Seadetes saad soovi korral sisestada e-posti aadressi, kuhu saad kuu kokkuvõtte PDF-i ise saata; äpp ainult eeltäidab selle saajaks. Pärast jagamist on fail sinu valitud äpi ja saaja käes ning kehtivad nende reeglid. Jagamiseks teeb äpp PDF-ist ajutise koopia oma privaatsesse vahemällu ja vanad ajutised koopiad eemaldatakse.</p>
